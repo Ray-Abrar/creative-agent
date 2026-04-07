@@ -1,0 +1,18 @@
+# Core agent + tools
+requests
+pillow
+
+# UI
+streamlit
+
+# Vector DB
+chromadb
+
+# Embeddings (BGE-small)
+sentence-transformers
+
+# HuggingFace API client
+huggingface-hub
+
+# Groq client for Llama 3 text generation
+groq
